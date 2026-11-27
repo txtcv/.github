@@ -4,7 +4,8 @@
 
 txtcv is a CLI-first plaintext CV builder for software developers. Keep your CV in YAML
 or JSON following the [JSON Resume schema], edit it in your favorite `$EDITOR`, and
-track changes in version control.
+track changes in version control. Keep job applications alongside your CV as Markdown
+files.
 
 Validate your CV offline, preview it locally, and save it as a PDF from your browser. No
 account, watermark, or export limit.
@@ -31,7 +32,7 @@ txtcv serve
 
 Prefer JSON? Use `txtcv init --format json` to create `cv.json` instead.
 
-Open http://localhost:9090. Refresh the page after editing your CV to see changes.
+Open http://localhost:9090. The preview reloads when you save your CV.
 
 ## Choose a theme
 
@@ -53,7 +54,18 @@ background graphics to preserve colors.
 
 PDF creation happens locally in your browser.
 
-Explore the [CLI source and documentation](https://github.com/txtcv/txtcv) or the
-[Homebrew tap](https://github.com/txtcv/homebrew-tap).
+## Track job applications
+
+From your CV directory, add an application, list your applications, and show one by ID:
+
+```sh
+txtcv jobs add --company Acme --role "Software Engineer" --status applied
+txtcv jobs
+txtcv jobs show acme-software-engineer
+```
+
+Edit `jobs/acme-software-engineer.md` to update the status or add interview notes. With
+`txtcv serve` running, choose **Jobs** above your CV and select a role to read its
+details. Refresh the page after editing an application.
 
 [JSON Resume schema]: https://jsonresume.org
