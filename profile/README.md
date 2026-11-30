@@ -10,7 +10,7 @@ files.
 Validate your CV offline, preview it locally, and save it as a PDF from your browser. No
 account, watermark, or export limit.
 
-## Quick start
+## 🚀 Quick start
 
 Install with [Homebrew](https://brew.sh) on macOS or Linux:
 
@@ -34,7 +34,7 @@ Prefer JSON? Use `txtcv init --format json` to create `cv.json` instead.
 
 Open http://localhost:9090. The preview reloads when you save your CV.
 
-## Choose a theme
+## 🎨 Choose a theme
 
 Choose from `default`, `minimal`, `code`, or `creative` in your CV:
 
@@ -46,7 +46,7 @@ meta:
 
 Or override it for a preview with `txtcv serve --theme creative`.
 
-## Save as PDF
+## 📄 Save as PDF
 
 Use your browser's **Print to PDF**. The preview includes A4 print styles with margins
 and page-break rules. Use 100% scale, disable browser headers and footers, and enable
@@ -54,7 +54,7 @@ background graphics to preserve colors.
 
 PDF creation happens locally in your browser.
 
-## Track job applications
+## 💼 Track job applications
 
 From your CV directory, add an application, list your applications, and show one by ID:
 
